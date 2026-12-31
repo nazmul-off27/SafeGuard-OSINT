@@ -1,6 +1,9 @@
 🛡️ SafeGuard OSINT & Public Cyber Defense Suite v3.0
 
-Developed by Nazmul (@nazmul-off27)
+🚫Only For Educational Purpose Use:-----
+
+Developed by Md Nazmul (@nazmul-off27)
+
 SafeGuard OSINT is an all-in-one, lightweight Python cybersecurity and open-source intelligence (OSINT) command-line utility built to help everyday users, students, and researchers defend against online scams, phishing attacks, malicious files, and digital threats.
 
 ✨ Key Features
