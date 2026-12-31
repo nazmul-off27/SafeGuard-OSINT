@@ -1,12 +1,12 @@
 🛡️ SafeGuard OSINT & Public Cyber Defense Suite v3.0
 
-🚫Only For Educational Purpose Use:-----
+🚫 Only For Educational Purpose Use:-----
 
 Developed by Md Nazmul (@nazmul-off27)
 
 SafeGuard OSINT is an all-in-one, lightweight Python cybersecurity and open-source intelligence (OSINT) command-line utility built to help everyday users, students, and researchers defend against online scams, phishing attacks, malicious files, and digital threats.
 
-✨ Key Features
+✨ Key Features...
 
 1. 📱 SIM / eSIM Network & Scam Risk Analyzer
 	• Validates international phone numbers and identifies the country, time zone, and telecom operator.
@@ -25,20 +25,32 @@ SafeGuard OSINT is an all-in-one, lightweight Python cybersecurity and open-sour
 6. 🚨 Emergency Cyber Attack Kill-Switch & Helplines
 	• Provides an instant First 60 Seconds response checklist to cut off attackers, freeze mobile banking accounts, and secure compromised profiles, along with official emergency helplines (Bangladesh).
 
-🚀 Installation & Usage (Termux / Linux)
-
-Clone the repository and install the required dependencies:
-bash
+📳 Android/Termux & Local Terminal by Smartphone...
+pkg update && pkg upgrade -y
+pkg install python git -y
 git clone https://github.com
 cd SafeGuard-OSINT
-pkg install python zbar -y
-pip install -r requirements.txt
 python safeguard_v3.py
-Use code with caution.
+
+💻 Linux / Kali Linux...
+sudo apt update && sudo apt install python3 python3-pip git -y
+git clone https://github.com
+cd SafeGuard-OSINT
+python3 safeguard_v3.py
+
+🪟 Windows...
+git clone https://github.com
+cd SafeGuard-OSINT
+python safeguard_v3.py
+
+🔄 Important for all-- if any command didn’t run or flie not found so try it___
+Termux:- git clone https://github.com && cd SafeGuard-OSINT && python safeguard_v3.py
+                    ⬇️
+Pc/Window:- git clone https://github.com; cd SafeGuard-OSINT; python safeguard_v3.py
 
 📸 Report Generation
 
-Every scan module includes an optional Save Report feature that exports timestamped .txt security reports for personal records or official cybercrime complaints.
+Every scan module includes based optional Save Report feature that exports timestamped .txt security reports for personal records or official cybercrime complaints.
 
 ⚖️ Legal & Ethical Disclaimer
 
@@ -48,3 +60,7 @@ This tool is developed strictly for educational, defensive, and public cyber-awa
 
 Copyright © 2026 Md Nazmul (nazmul-off27).
 This project is open-source and available under the MIT License.
+
+✍️ More Information & helps please contact me 👇
+EMAIL: mdnazmulofficial@yandex.com
+🫶..stay support & connected our helping team..🫶
