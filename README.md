@@ -26,6 +26,7 @@ SafeGuard OSINT is an all-in-one, lightweight Python cybersecurity and open-sour
 	• Provides an instant First 60 Seconds response checklist to cut off attackers, freeze mobile banking accounts, and secure compromised profiles, along with official emergency helplines (Bangladesh).
 
 📳 Android/Termux & Local Terminal by Smartphone...
+
 pkg update && pkg upgrade -y
 pkg install python git -y
 git clone https://github.com
@@ -33,19 +34,24 @@ cd SafeGuard-OSINT
 python safeguard_v3.py
 
 💻 Linux / Kali Linux...
+
 sudo apt update && sudo apt install python3 python3-pip git -y
 git clone https://github.com
 cd SafeGuard-OSINT
 python3 safeguard_v3.py
 
 🪟 Windows...
+
 git clone https://github.com
 cd SafeGuard-OSINT
 python safeguard_v3.py
 
 🔄 Important for all-- if any command didn’t run or flie not found so try it___
+
 Termux:- git clone https://github.com && cd SafeGuard-OSINT && python safeguard_v3.py
+
                     ⬇️
+					
 Pc/Window:- git clone https://github.com; cd SafeGuard-OSINT; python safeguard_v3.py
 
 📸 Report Generation
